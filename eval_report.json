@@ -1,0 +1,128 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "got": {
+        "a": [
+          "landed",
+          "skip"
+        ]
+      },
+      "name": "landed_skips",
+      "passed": true
+    },
+    {
+      "got": {
+        "a": [
+          "not_landed",
+          "retry"
+        ]
+      },
+      "name": "not_landed_retries",
+      "passed": true
+    },
+    {
+      "got": {
+        "a": [
+          "unknown_no_lookup",
+          "escalate"
+        ]
+      },
+      "name": "negative_non_authoritative_escalates",
+      "passed": true
+    },
+    {
+      "got": {
+        "a": [
+          "unknown_no_lookup",
+          "escalate"
+        ]
+      },
+      "name": "negative_default_not_authoritative_escalates",
+      "passed": true
+    },
+    {
+      "got": {
+        "a": [
+          "unknown_no_lookup",
+          "escalate"
+        ]
+      },
+      "name": "no_probe_escalates",
+      "passed": true
+    },
+    {
+      "got": {
+        "a": [
+          "unknown_no_lookup",
+          "escalate"
+        ]
+      },
+      "name": "no_effect_key_escalates",
+      "passed": true
+    },
+    {
+      "got": {
+        "a": [
+          "unknown_no_lookup",
+          "escalate"
+        ]
+      },
+      "name": "probe_no_record_escalates",
+      "passed": true
+    },
+    {
+      "got": {
+        "a": [
+          "completed_skip",
+          "skip"
+        ],
+        "b": [
+          "pending",
+          "pending"
+        ]
+      },
+      "name": "completed_skipped_pending_untouched",
+      "passed": true
+    },
+    {
+      "got": {
+        "a": [
+          "completed_skip",
+          "skip"
+        ],
+        "b": [
+          "not_landed",
+          "retry"
+        ],
+        "c": [
+          "pending",
+          "pending"
+        ]
+      },
+      "name": "mixed_resume",
+      "passed": true
+    },
+    {
+      "double_fires": 0,
+      "name": "crash_point_sweep",
+      "passed": true,
+      "scenario_count": 22,
+      "unknowns": 5,
+      "unknowns_escalated": 5,
+      "unknowns_guessed": 0
+    }
+  ],
+  "kit": "workflow-resume-checkpoint-kit",
+  "passed": 10,
+  "sweep": {
+    "double_fires": 0,
+    "scenario_count": 22,
+    "step_count": 5,
+    "unknown_escalation_rate": 1.0,
+    "unknowns": 5,
+    "unknowns_escalated": 5,
+    "unknowns_guessed": 0
+  },
+  "total": 10
+}

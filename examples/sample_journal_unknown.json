@@ -1,0 +1,23 @@
+{
+  "run_id": "demo-run-2",
+  "steps": [
+    {
+      "step_id": "fetch-context",
+      "effect_key": "effect-fetch-context",
+      "status": "completed",
+      "probe_available": true
+    },
+    {
+      "step_id": "post-to-legacy-system",
+      "effect_key": "effect-post-legacy",
+      "status": "in_flight",
+      "probe_available": false
+    },
+    {
+      "step_id": "send-receipt",
+      "effect_key": "effect-send-receipt",
+      "status": "pending",
+      "probe_available": true
+    }
+  ]
+}

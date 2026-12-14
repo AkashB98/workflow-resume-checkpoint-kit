@@ -1,0 +1,6 @@
+{
+  "effect-charge-card": true,
+  "effect-fetch-context": true,
+  "effect-post-legacy": true,
+  "effect-send-receipt": false
+}

@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "workflow-resume-checkpoint-kit"
+version = "0.1.0"
+description = "Reconcile the one in-flight step of a crashed agent workflow: landed, not landed, or unknown — never guessed."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+[tool.setuptools.packages.find]
+include = ["workflow_resume_checkpoint*"]

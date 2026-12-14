@@ -1,0 +1,19 @@
+{
+  "description": "Golden expectations are encoded in workflow_resume_checkpoint/evals.py and pinned by tests; eval_report.json is the generated, byte-stable output.",
+  "sweep": {
+    "assertions": {
+      "double_fires": 0,
+      "unknown_escalation_rate": 1.0,
+      "unknowns_guessed": 0
+    },
+    "boundaries": 6,
+    "probe_values": [
+      true,
+      false
+    ],
+    "scenarios": 22,
+    "sent_not_recorded": 5,
+    "steps": 5
+  },
+  "tightening": "not_landed only on an authoritative/definitive negative probe; a merely-negative or non-authoritative 'not found' is unknown_no_lookup -> escalate, never auto-retried"
+}
